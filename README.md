@@ -64,6 +64,8 @@ streamlit run app.py
 - setup_2_typed: since we loaded the columns as text, we need to convert each column to proper data type. I have used NULLIF for item, category and payment method columns so that if a column have a missing data it will be filled with NULL value. Remaining columns are converted to their suitable data types.
 - setup_3_menu: menu table is created because we want to know unique prices for each item. I have used MODE() to calculate the most frequent price for each item so we that we dont have to guess. And the number of different prices for each item using COUNT() and DISTINCT() method.
 - setup_4_filled: Now that we have converted the data type of each column and also fill the nulls wherever missing values are there.
-its time to fill the columns appropriately. In step1, we use COALESCE() function to fill prices orderly(original, menu price or a calculated field). In step2, we filled items using 
+its time to fill the columns appropriately. In step1, we use COALESCE() function to fill prices orderly(original, menu price or a calculated field). In step2, we filled items using unique prices. "I imputed missing item names using a price-based lookup from the derived menu table. Only prices associated with exactly one distinct item were considered to avoid ambiguous imputation.
+- setup_5_clean: finally, created the clean sales table where NULLS are avoided so that this table can be used later on to compare which rows are dropped and also before cleaning and after cleaning. 
+
 
 
