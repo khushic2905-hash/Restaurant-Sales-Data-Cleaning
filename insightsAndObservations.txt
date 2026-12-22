@@ -1,0 +1,9 @@
+1. item is the worst column. 10% missing. Payment method is 6.2%.
+2. Every item sells at exactly one price. That one fact lets you rebuild most missing prices, quantities and totals.
+3. missing prices drops from 876 to 430 after filling. however there are still missing prices. missing items 
+drops from 1758 to 1341. items can only be filled when price is unique, $3 can be a side salad or lemonade
+so it stays unknown.
+4. Data cant be worked out from anywhere else so the 1341 rows with no valid data are dropped.
+5. final result: 16,193 of 17,534 rows are kept (92.4%)
+6. Pasta Alfredo brings the most revenue
+
